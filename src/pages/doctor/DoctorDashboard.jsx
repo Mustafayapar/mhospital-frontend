@@ -77,7 +77,7 @@ const DoctorDashboard = () => {
                           </button>
                           <button
                             onClick={async () => {
-                              await api.delete(`/doctor/appointments/${appt.id}`);
+                              await api.delete(`/appointments/${appt.id}`);
                               fetchAppointments();
                             }}
                             className="bg-red-500 text-white px-3 py-1 rounded-lg hover:bg-red-600 transition"
